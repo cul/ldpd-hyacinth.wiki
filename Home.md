@@ -1,4 +1,4 @@
-Welcome to the Hyacinth wiki!
+Welcome to the Hyacinth documentation wiki!
 
 # Projects
 
